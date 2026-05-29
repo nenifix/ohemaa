@@ -1,0 +1,10 @@
+{
+  "servers": [
+    {
+      "name": "opencode",
+      "command": "opencode",
+      "args": ["--stdio"],
+      "env": {}
+    }
+  ]
+}
